@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "A mobile governance platform like Tempo.Vote could be a game-changer for Cardano. Mobile is where most people live their digital lives, and if governance is to be truly inclusive, it has to meet users where they are. By making it easier for people to participate in governance from anywhere, this project could significantly widen the circle of active voters and contributors. While they have not yet delivered a funded Catalyst project, this also means they are hungry to prove themselves — and the scope of this proposal suggests they’ve thought big about what’s possible. Their vision for integrated mobile governance and a lending pool for governance participation is bold and could inspire more innovation in this space. The requested budget, though substantial, reflects the complexity of building secure, reliable, and scalable governance infrastructure. Investing in a team willing to push Cardano governance into mobile-native territory could yield long-term dividends in participation, decentralization, and adoption. The features outlined — especially mobile-first governance actions and a governance-focused lending mechanism — show ambition and an understanding of gaps in current tooling. Backing them now could accelerate the pace at which governance on Cardano becomes truly global and always-accessible. In short, this proposal represents a high-upside bet on expanding participation, experimenting with new governance incentives, and positioning Cardano as the most user-friendly blockchain for decentralized decision-making."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
